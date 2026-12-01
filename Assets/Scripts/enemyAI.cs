@@ -24,6 +24,16 @@ public class EnemyAI : MonoBehaviour
     [SerializeField] private SpriteRenderer sprite;
     [SerializeField] private Animator anim;
 
+    [Header("Knockback Settings")]
+    [SerializeField] private float knockbackForce = 5f;
+    [SerializeField] private float knockbackUpForce = 2f;
+    [SerializeField] private float knockbackDuration = 0.25f;
+
+    [Header("Health")]
+    [SerializeField] private int health = 5;
+
+private bool isKnockedBack;
+
     private bool isChasing;
     private float nextAttackTime;
 
@@ -59,6 +69,9 @@ public class EnemyAI : MonoBehaviour
 
     private void FixedUpdate()
     {
+        if (isKnockedBack)
+        return;
+
         if (player == null || !isChasing)
         {
             StopMovement();
@@ -129,4 +142,48 @@ public class EnemyAI : MonoBehaviour
         Gizmos.color = Color.red;
         Gizmos.DrawWireSphere(transform.position, attackRange);
     }
+    
+    
+    public void ApplyHit(int damage, Transform attacker)
+{
+    if (isKnockedBack)
+        return;
+
+    health -= damage;
+
+    Debug.Log("Inimigo recebeu Hit! Vida: " + health);
+
+    // Ativa a animação de dano
+    if (anim != null)
+        anim.SetTrigger("Hurt");
+
+    // Calcula a direção para longe do atacante
+    float direction = Mathf.Sign(transform.position.x - attacker.position.x);
+
+    if (direction == 0)
+        direction = 1f;
+
+    // Aplica o impulso
+    rb.linearVelocity = new Vector2(
+        direction * knockbackForce,
+        knockbackUpForce
+    );
+
+    StartCoroutine(KnockbackRoutine());
+
+    if (health <= 0)
+    {
+        Destroy(gameObject);
+    }
 }
+
+private System.Collections.IEnumerator KnockbackRoutine()
+{
+    isKnockedBack = true;
+
+    yield return new WaitForSeconds(knockbackDuration);
+
+    isKnockedBack = false;
+}
+}
+
