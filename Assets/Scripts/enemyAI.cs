@@ -1,0 +1,132 @@
+
+using UnityEngine;
+
+[RequireComponent(typeof(Rigidbody2D))]
+public class EnemyAI : MonoBehaviour
+{
+    [Header("Target")]
+    [SerializeField] private Transform player;
+
+    [Header("Detection Settings")]
+    [SerializeField] private float detectionRange = 5f;
+
+    [Header("Movement Settings")]
+    [SerializeField] private float moveSpeed = 2.5f;
+    [SerializeField] private float stopDistance = 1f;
+
+    [Header("Attack Settings")]
+    [SerializeField] private float attackRange = 1.2f;
+    [SerializeField] private int attackDamage = 1;
+    [SerializeField] private float attackCooldown = 1.5f;
+
+    [Header("References")]
+    [SerializeField] private Rigidbody2D rb;
+    [SerializeField] private SpriteRenderer sprite;
+    [SerializeField] private Animator anim;
+
+    private bool isChasing;
+    private float nextAttackTime;
+
+    private PlayerHealth playerHealth;
+
+    private void Awake()
+    {
+        if (rb == null)
+            rb = GetComponent<Rigidbody2D>();
+
+        if (sprite == null)
+            sprite = GetComponent<SpriteRenderer>();
+
+        if (anim == null)
+            anim = GetComponent<Animator>();
+
+        if (player != null)
+            playerHealth = player.GetComponent<PlayerHealth>();
+    }
+
+    private void Update()
+    {
+        if (player == null)
+            return;
+
+        float distance = Vector2.Distance(
+            transform.position,
+            player.position
+        );
+
+        isChasing = distance <= detectionRange;
+    }
+
+    private void FixedUpdate()
+    {
+        if (player == null || !isChasing)
+        {
+            StopMovement();
+            return;
+        }
+
+        float distanceX = player.position.x - transform.position.x;
+        float distanceY = Mathf.Abs(player.position.y - transform.position.y);
+
+        // Verifica se o Player está perto o suficiente para o ataque
+        if (Mathf.Abs(distanceX) <= attackRange && distanceY <= 1.2f)
+        {
+            StopMovement();
+            AttackPlayer();
+            return;
+        }
+
+        ChasePlayer();
+    }
+
+    private void ChasePlayer()
+    {
+        float distanceX = player.position.x - transform.position.x;
+
+        if (Mathf.Abs(distanceX) <= stopDistance)
+        {
+            StopMovement();
+            return;
+        }
+
+        float direction = Mathf.Sign(distanceX);
+
+        rb.linearVelocity = new Vector2(
+            direction * moveSpeed,
+            rb.linearVelocity.y
+        );
+
+        if (sprite != null)
+            sprite.flipX = direction < 0;
+    }
+
+    private void AttackPlayer()
+    {
+        StopMovement();
+
+        if (Time.time >= nextAttackTime)
+        {
+            nextAttackTime = Time.time + attackCooldown;
+
+            if (anim != null)
+                anim.SetTrigger("Attack");
+
+            if (playerHealth != null)
+                playerHealth.TakeDamage(attackDamage);
+        }
+    }
+
+    private void StopMovement()
+    {
+        rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
+    }
+
+    private void OnDrawGizmosSelected()
+    {
+        Gizmos.color = Color.yellow;
+        Gizmos.DrawWireSphere(transform.position, detectionRange);
+
+        Gizmos.color = Color.red;
+        Gizmos.DrawWireSphere(transform.position, attackRange);
+    }
+}
