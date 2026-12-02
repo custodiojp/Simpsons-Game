@@ -32,7 +32,12 @@ public class EnemyAI : MonoBehaviour
     [Header("Health")]
     [SerializeField] private int health = 5;
 
-private bool isKnockedBack;
+    [Header("Ground Detection")]
+    [SerializeField] private LayerMask groundLayer;
+
+    private bool isGrounded;
+
+    private bool isKnockedBack;
 
     private bool isChasing;
     private float nextAttackTime;
@@ -111,6 +116,9 @@ private bool isKnockedBack;
 
         if (sprite != null)
             sprite.flipX = direction < 0;
+
+        if (anim != null)
+            anim.SetBool("isWalking", true);
     }
 
     private void AttackPlayer()
@@ -132,6 +140,9 @@ private bool isKnockedBack;
     private void StopMovement()
     {
         rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
+
+        if (anim != null)
+            anim.SetBool("isWalking", false);
     }
 
     private void OnDrawGizmosSelected()
@@ -177,13 +188,34 @@ private bool isKnockedBack;
     }
 }
 
-private System.Collections.IEnumerator KnockbackRoutine()
-{
-    isKnockedBack = true;
+    private System.Collections.IEnumerator KnockbackRoutine()
+    {
+        isKnockedBack = true;
 
-    yield return new WaitForSeconds(knockbackDuration);
+        yield return new WaitForSeconds(knockbackDuration);
 
-    isKnockedBack = false;
-}
+        // Aguarda o inimigo tocar o chão
+        while (!isGrounded)
+        {
+            yield return null;
+        }
+
+        isKnockedBack = false;
+    }
+    private void OnCollisionStay2D(Collision2D collision)
+    {
+        if (((1 << collision.gameObject.layer) & groundLayer.value) != 0)
+        {
+            isGrounded = true;
+        }
+    }
+
+    private void OnCollisionExit2D(Collision2D collision)
+    {
+        if (((1 << collision.gameObject.layer) & groundLayer.value) != 0)
+        {
+            isGrounded = false;
+        }
+    }
 }
 
