@@ -1110,7 +1110,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.013379395, y: 0.005042374}
+  m_Offset: {x: -0.013379395, y: 0.03382136}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -1120,7 +1120,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.40663606, y: 0.66212404}
+  m_Size: {x: 0.40663606, y: 0.6045661}
   m_EdgeRadius: 0
 --- !u!212 &629436883
 SpriteRenderer:
@@ -1214,7 +1214,7 @@ MonoBehaviour:
   moveSpeed: 6
   jumpForce: 10
   groundCheckRadius: 0.2
-  fallMultiplier: 3
+  fallMultiplier: 7
   lowJumpMultiplier: 2
   groundCheckPoint: {fileID: 1249152243}
   groundLayer:
@@ -1224,7 +1224,7 @@ MonoBehaviour:
   coinText: {fileID: 1040035847}
   Anim: {fileID: 0}
   HitCollider: {fileID: 381863869}
-  knockbackForce: 8
+  knockbackForce: 9
   knockbackUpForce: 4.5
   knockbackDuration: 1.5
 --- !u!95 &629436886
@@ -1737,7 +1737,7 @@ MonoBehaviour:
   detectionRange: 12
   moveSpeed: 4
   stopDistance: 2.5
-  attackRange: 3.5
+  attackRange: 3
   attackDamage: 1
   attackCooldown: 3
   rb: {fileID: 0}
@@ -1750,8 +1750,8 @@ MonoBehaviour:
   groundLayer:
     serializedVersion: 2
     m_Bits: 64
-  attackWindup: 0.6
-  attackRecovery: 0.3
+  attackWindup: 0.9
+  attackRecovery: 0.4
 --- !u!95 &935679477
 Animator:
   serializedVersion: 7
