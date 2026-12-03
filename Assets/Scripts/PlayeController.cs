@@ -30,6 +30,13 @@ public class PlatformController : MonoBehaviour
     [Header("Attack Settings")]
     [SerializeField] private GameObject HitCollider;
 
+    [Header("Damage Settings")]
+    [SerializeField] private float knockbackForce = 6f;
+    [SerializeField] private float knockbackUpForce = 3f;
+    [SerializeField] private float knockbackDuration = 0.35f;
+
+
+
     // Input Actions - using your PlayerActionMap asset
     private PlayerActionMap inputActions;
     private InputAction moveAction;
@@ -39,7 +46,8 @@ public class PlatformController : MonoBehaviour
     private Vector2 moveInput;
     private bool isJumping;
     private bool isGrounded;
-    
+    private bool isBeingKnockedBack;
+
     private void Awake()
     {
         // Get or add Rigidbody2D
@@ -100,10 +108,12 @@ public class PlatformController : MonoBehaviour
     }
     
     private void FixedUpdate()
-    {
-        // Apply movement
-        MovePlayer();
-    }
+{
+    if (isBeingKnockedBack)
+        return;
+
+    MovePlayer();
+}
     
     private void CheckGrounded()
     {
@@ -232,4 +242,38 @@ public class PlatformController : MonoBehaviour
     string currentSceneName = SceneManager.GetActiveScene().name;
     SceneManager.LoadSceneAsync(currentSceneName);
     }
+    public void ApplyKnockback(Transform attacker)
+{
+    if (isBeingKnockedBack)
+        return;
+
+    // Calcula a direção para longe do inimigo
+    float direction = Mathf.Sign(
+        transform.position.x - attacker.position.x
+    );
+
+    if (direction == 0)
+        direction = 1f;
+
+    // Interrompe o movimento normal
+    isBeingKnockedBack = true;
+
+    // Ativa a animação Hurt
+    Anim.SetTrigger("Hurt");
+
+    // Aplica o impulso
+    rb.linearVelocity = new Vector2(
+        direction * knockbackForce,
+        knockbackUpForce
+    );
+
+    StartCoroutine(KnockbackRoutine());
+}
+
+private System.Collections.IEnumerator KnockbackRoutine()
+{
+    yield return new WaitForSeconds(knockbackDuration);
+
+    isBeingKnockedBack = false;
+}
 }

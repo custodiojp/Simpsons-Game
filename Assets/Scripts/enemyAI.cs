@@ -35,6 +35,11 @@ public class EnemyAI : MonoBehaviour
     [Header("Ground Detection")]
     [SerializeField] private LayerMask groundLayer;
 
+    [SerializeField] private float attackWindup = 0.4f;
+    [SerializeField] private float attackRecovery = 0.3f;
+
+    private bool isAttacking;
+
     private bool isGrounded;
 
     private bool isKnockedBack;
@@ -122,21 +127,42 @@ public class EnemyAI : MonoBehaviour
     }
 
     private void AttackPlayer()
+{
+    StopMovement();
+
+    if (isAttacking || Time.time < nextAttackTime)
+        return;
+
+    StartCoroutine(AttackRoutine());
+}
+    private System.Collections.IEnumerator AttackRoutine()
+{
+    isAttacking = true;
+
+    nextAttackTime = Time.time + attackCooldown;
+
+    // Inicia a animação de ataque
+    if (anim != null)
+        anim.SetTrigger("Attack");
+
+    // Aguarda o momento do impacto
+    yield return new WaitForSeconds(attackWindup);
+
+    // Confere se o Player continua próximo
+    float distanceX = Mathf.Abs(player.position.x - transform.position.x);
+    float distanceY = Mathf.Abs(player.position.y - transform.position.y);
+
+    if (distanceX <= attackRange && distanceY <= 1.2f)
     {
-        StopMovement();
-
-        if (Time.time >= nextAttackTime)
-        {
-            nextAttackTime = Time.time + attackCooldown;
-
-            if (anim != null)
-                anim.SetTrigger("Attack");
-
-            if (playerHealth != null)
-                playerHealth.TakeDamage(attackDamage);
-        }
+        if (playerHealth != null)
+            playerHealth.TakeDamage(attackDamage, transform);
     }
 
+    // Tempo de recuperação
+    yield return new WaitForSeconds(attackRecovery);
+
+    isAttacking = false;
+}
     private void StopMovement()
     {
         rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
