@@ -47,6 +47,7 @@ public class PlatformController : MonoBehaviour
     private bool isJumping;
     private bool isGrounded;
     private bool isBeingKnockedBack;
+    private bool isAttacking;
 
     private void Awake()
     {
@@ -92,9 +93,23 @@ public class PlatformController : MonoBehaviour
         HitAction.Disable();
     }
     private void OnHit(InputAction.CallbackContext context)
-    {
-        Anim.SetTrigger("Attack");
-    }
+{
+    if (isAttacking || isBeingKnockedBack)
+        return;
+
+    isAttacking = true;
+
+    // Interrompe o movimento imediatamente
+    moveInput = Vector2.zero;
+
+    rb.linearVelocity = new Vector2(
+        0f,
+        rb.linearVelocity.y
+    );
+
+    Anim.SetTrigger("Attack");
+}
+
     private void Update()
     {
         // Read movement input from YOUR configured Move action
@@ -108,12 +123,22 @@ public class PlatformController : MonoBehaviour
     }
     
     private void FixedUpdate()
-{
-    if (isBeingKnockedBack)
+   {
+        if (isBeingKnockedBack)
         return;
 
+        if (isAttacking)
+     {
+        rb.linearVelocity = new Vector2(
+            0f,
+            rb.linearVelocity.y
+        );
+
+        return;
+     }
+
     MovePlayer();
-}
+    }
     
     private void CheckGrounded()
     {
@@ -246,6 +271,11 @@ public class PlatformController : MonoBehaviour
 {
     if (isBeingKnockedBack)
         return;
+        
+        isAttacking = false;
+
+    if (HitCollider != null)
+    HitCollider.SetActive(false);
 
     // Calcula a direção para longe do inimigo
     float direction = Mathf.Sign(
@@ -275,5 +305,9 @@ private System.Collections.IEnumerator KnockbackRoutine()
     yield return new WaitForSeconds(knockbackDuration);
 
     isBeingKnockedBack = false;
+}
+public void EndAttack()
+{
+    isAttacking = false;
 }
 }

@@ -243,5 +243,12 @@ public class EnemyAI : MonoBehaviour
             isGrounded = false;
         }
     }
+    public void SetTarget(Transform target)
+{
+    player = target;
+
+    if (player != null)
+        playerHealth = player.GetComponent<PlayerHealth>();
+}
 }
 
