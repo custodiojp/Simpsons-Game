@@ -109,7 +109,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0dbaa7161a389524a9aa9111a9ea2ae7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
-  health: 3
+  health: 2
 --- !u!61 &5920555574047043844
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -144,7 +144,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.003176093, y: 0.0031490773}
+  m_Offset: {x: 0.003176093, y: 0.026599765}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -154,7 +154,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.3457393, y: 0.6913916}
+  m_Size: {x: 0.3457393, y: 0.5975889}
   m_EdgeRadius: 0
 --- !u!50 &9189428060101897136
 Rigidbody2D:
@@ -168,7 +168,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 2
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 1
@@ -219,20 +219,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAI
   player: {fileID: 0}
   detectionRange: 10
-  moveSpeed: 2.5
-  stopDistance: 1
-  attackRange: 1.2
+  moveSpeed: 3.5
+  stopDistance: 1.5
+  attackRange: 3.5
   attackDamage: 1
-  attackCooldown: 1.5
+  attackCooldown: 1.2
   rb: {fileID: 0}
   sprite: {fileID: 0}
   anim: {fileID: 0}
-  knockbackForce: 5
-  knockbackUpForce: 2
-  knockbackDuration: 0.25
+  knockbackForce: 6
+  knockbackUpForce: 4
+  knockbackDuration: 2.5
   health: 5
   groundLayer:
     serializedVersion: 2
-    m_Bits: 0
-  attackWindup: 0.4
+    m_Bits: 64
+  attackWindup: 1
   attackRecovery: 0.3
