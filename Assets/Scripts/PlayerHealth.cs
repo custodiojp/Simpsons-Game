@@ -72,4 +72,18 @@ public class PlayerHealth : MonoBehaviour
             healthBar.value = health;
         }
     }
+
+    public void Heal(int amount)
+    {
+    if (health <= 0)
+        return;
+
+    health += amount;
+    health = Mathf.Clamp(health, 0, maxHealth);
+
+    UpdateHealthBar();
+
+    Debug.Log("Homer recuperou vida! Vida atual: " + health);
+    }
+
 }

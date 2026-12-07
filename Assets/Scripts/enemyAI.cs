@@ -1,5 +1,6 @@
 
 using UnityEngine;
+using System.Collections;
 
 [RequireComponent(typeof(Rigidbody2D))]
 public class EnemyAI : MonoBehaviour
@@ -18,6 +19,8 @@ public class EnemyAI : MonoBehaviour
     [SerializeField] private float attackRange = 1.2f;
     [SerializeField] private int attackDamage = 1;
     [SerializeField] private float attackCooldown = 1.5f;
+    [SerializeField] private float attackWindup = 0.4f;
+    [SerializeField] private float attackRecovery = 0.3f;
 
     [Header("References")]
     [SerializeField] private Rigidbody2D rb;
@@ -35,16 +38,23 @@ public class EnemyAI : MonoBehaviour
     [Header("Ground Detection")]
     [SerializeField] private LayerMask groundLayer;
 
-    [SerializeField] private float attackWindup = 0.4f;
-    [SerializeField] private float attackRecovery = 0.3f;
+    [Header("Food Drop")]
+    [SerializeField] private GameObject foodPrefab;
+
+    [Range(0f, 100f)]
+    [SerializeField] private float foodDropChance = 35f;
+
+    [Header("Death Effect")]
+    [SerializeField] private float deathDelay = 0.5f;
+    [SerializeField] private int blinkCount = 3;
+    [SerializeField] private float blinkInterval = 0.12f;
 
     private bool isAttacking;
-
     private bool isGrounded;
-
     private bool isKnockedBack;
-
     private bool isChasing;
+    private bool isDead;
+
     private float nextAttackTime;
 
     private PlayerHealth playerHealth;
@@ -66,7 +76,7 @@ public class EnemyAI : MonoBehaviour
 
     private void Update()
     {
-        if (player == null)
+        if (isDead || player == null)
             return;
 
         float distance = Vector2.Distance(
@@ -79,8 +89,8 @@ public class EnemyAI : MonoBehaviour
 
     private void FixedUpdate()
     {
-        if (isKnockedBack)
-        return;
+        if (isDead || isKnockedBack)
+            return;
 
         if (player == null || !isChasing)
         {
@@ -91,7 +101,6 @@ public class EnemyAI : MonoBehaviour
         float distanceX = player.position.x - transform.position.x;
         float distanceY = Mathf.Abs(player.position.y - transform.position.y);
 
-        // Verifica se o Player está perto o suficiente para o ataque
         if (Mathf.Abs(distanceX) <= attackRange && distanceY <= 1.2f)
         {
             StopMovement();
@@ -127,45 +136,53 @@ public class EnemyAI : MonoBehaviour
     }
 
     private void AttackPlayer()
-{
-    StopMovement();
-
-    if (isAttacking || Time.time < nextAttackTime)
-        return;
-
-    StartCoroutine(AttackRoutine());
-}
-    private System.Collections.IEnumerator AttackRoutine()
-{
-    isAttacking = true;
-
-    nextAttackTime = Time.time + attackCooldown;
-
-    // Inicia a animação de ataque
-    if (anim != null)
-        anim.SetTrigger("Attack");
-
-    // Aguarda o momento do impacto
-    yield return new WaitForSeconds(attackWindup);
-
-    // Confere se o Player continua próximo
-    float distanceX = Mathf.Abs(player.position.x - transform.position.x);
-    float distanceY = Mathf.Abs(player.position.y - transform.position.y);
-
-    if (distanceX <= attackRange && distanceY <= 1.2f)
     {
-        if (playerHealth != null)
-            playerHealth.TakeDamage(attackDamage, transform);
+        StopMovement();
+
+        if (isAttacking || Time.time < nextAttackTime)
+            return;
+
+        StartCoroutine(AttackRoutine());
     }
 
-    // Tempo de recuperação
-    yield return new WaitForSeconds(attackRecovery);
+    private IEnumerator AttackRoutine()
+    {
+        isAttacking = true;
+        nextAttackTime = Time.time + attackCooldown;
 
-    isAttacking = false;
-}
+        if (anim != null)
+            anim.SetTrigger("Attack");
+
+        yield return new WaitForSeconds(attackWindup);
+
+        if (player == null || isDead)
+            yield break;
+
+        float distanceX = Mathf.Abs(
+            player.position.x - transform.position.x
+        );
+
+        float distanceY = Mathf.Abs(
+            player.position.y - transform.position.y
+        );
+
+        if (distanceX <= attackRange && distanceY <= 1.2f)
+        {
+            if (playerHealth != null)
+                playerHealth.TakeDamage(attackDamage, transform);
+        }
+
+        yield return new WaitForSeconds(attackRecovery);
+
+        isAttacking = false;
+    }
+
     private void StopMovement()
     {
-        rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
+        rb.linearVelocity = new Vector2(
+            0f,
+            rb.linearVelocity.y
+        );
 
         if (anim != null)
             anim.SetBool("isWalking", false);
@@ -179,48 +196,147 @@ public class EnemyAI : MonoBehaviour
         Gizmos.color = Color.red;
         Gizmos.DrawWireSphere(transform.position, attackRange);
     }
+
     
-    
-    public void ApplyHit(int damage, Transform attacker)
+public void ApplyHit(int damage, Transform attacker)
 {
-    if (isKnockedBack)
+    if (isDead)
         return;
 
     health -= damage;
 
-    Debug.Log("Inimigo recebeu Hit! Vida: " + health);
+    Debug.Log("VIDA ATUAL DO INIMIGO: " + health);
+    Debug.Log("DANO RECEBIDO: " + damage);
 
-    // Ativa a animação de dano
+    // Verifica primeiro se o inimigo morreu
+    if (health <= 0)
+    {
+        Debug.Log("VIDA CHEGOU A ZERO! CHAMANDO DIE!");
+        Die();
+        return;
+    }
+
+    // Se já estiver sofrendo knockback,
+    // não aplica outro impulso.
+    if (isKnockedBack)
+        return;
+
     if (anim != null)
         anim.SetTrigger("Hurt");
 
-    // Calcula a direção para longe do atacante
-    float direction = Mathf.Sign(transform.position.x - attacker.position.x);
+    float direction = 1f;
+
+    if (attacker != null)
+    {
+        direction = Mathf.Sign(
+            transform.position.x - attacker.position.x
+        );
+    }
 
     if (direction == 0)
         direction = 1f;
 
-    // Aplica o impulso
     rb.linearVelocity = new Vector2(
         direction * knockbackForce,
         knockbackUpForce
     );
 
     StartCoroutine(KnockbackRoutine());
-
-    if (health <= 0)
-    {
-        Destroy(gameObject);
-    }
 }
 
-    private System.Collections.IEnumerator KnockbackRoutine()
+
+    private void Die()
+{
+    if (isDead)
+        return;
+
+    Debug.Log("TESTE DEFINITIVO - DIE NOVO EXECUTADO!");
+
+    isDead = true;
+    isKnockedBack = true;
+    isAttacking = false;
+
+    StopAllCoroutines();
+
+    rb.linearVelocity = Vector2.zero;
+
+    if (anim != null)
+    {
+        anim.SetBool("isWalking", false);
+        anim.SetTrigger("Hurt");
+    }
+
+    StartCoroutine(DeathRoutine());
+}
+
+    
+
+private IEnumerator DeathRoutine()
+{
+    Debug.Log("DEATH ROUTINE INICIADA!");
+    // Aguarda antes de começar a piscar.
+    yield return new WaitForSecondsRealtime(deathDelay);
+
+    // Faz o inimigo piscar.
+    yield return new WaitForSecondsRealtime(0.1f);
+
+    // Faz o inimigo piscar.
+    for (int i = 0; i < blinkCount; i++)
+    {
+        if (sprite != null)
+            sprite.enabled = false;
+
+        yield return new WaitForSecondsRealtime(blinkInterval);
+
+        if (sprite != null)
+            sprite.enabled = true;
+
+        yield return new WaitForSecondsRealtime(blinkInterval);
+    }
+
+    // Garante que o sprite termine visível.
+    if (sprite != null)
+        sprite.enabled = true;
+
+    Debug.Log("PISCADAS FINALIZADAS!");
+
+    // Verifica a chance de dropar comida.
+    if (foodPrefab != null)
+    {
+        float randomChance = Random.Range(0f, 100f);
+
+        Debug.Log("Chance sorteada: " + randomChance);
+
+        if (randomChance < foodDropChance)
+        {
+            Instantiate(
+                foodPrefab,
+                transform.position,
+                Quaternion.identity
+            );
+
+            Debug.Log("COMIDA CRIADA!");
+        }
+        else
+        {
+            Debug.Log("SEM DROP NESTA MORTE!");
+        }
+    }
+    else
+    {
+        Debug.LogError("FoodPrefab não foi atribuído!");
+    }
+
+    Destroy(gameObject);
+}
+
+
+    private IEnumerator KnockbackRoutine()
     {
         isKnockedBack = true;
 
         yield return new WaitForSeconds(knockbackDuration);
 
-        // Aguarda o inimigo tocar o chão
         while (!isGrounded)
         {
             yield return null;
@@ -228,6 +344,7 @@ public class EnemyAI : MonoBehaviour
 
         isKnockedBack = false;
     }
+
     private void OnCollisionStay2D(Collision2D collision)
     {
         if (((1 << collision.gameObject.layer) & groundLayer.value) != 0)
@@ -243,12 +360,12 @@ public class EnemyAI : MonoBehaviour
             isGrounded = false;
         }
     }
+
     public void SetTarget(Transform target)
-{
-    player = target;
+    {
+        player = target;
 
-    if (player != null)
-        playerHealth = player.GetComponent<PlayerHealth>();
+        if (player != null)
+            playerHealth = player.GetComponent<PlayerHealth>();
+    }
 }
-}
-

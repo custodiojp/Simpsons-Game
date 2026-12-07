@@ -1,0 +1,4771 @@
+fileFormatVersion: 2
+guid: 0ccf0669b4ab6e6429b78e9dc185681d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4514075256606142114
+    second: ItensLevel_0
+  - first:
+      213: 6232985939385708955
+    second: ItensLevel_1
+  - first:
+      213: 1787888307533655446
+    second: ItensLevel_2
+  - first:
+      213: 3038538606511521161
+    second: ItensLevel_3
+  - first:
+      213: -7677567918313123345
+    second: ItensLevel_4
+  - first:
+      213: -1551552808179397453
+    second: ItensLevel_5
+  - first:
+      213: 1251315480918596913
+    second: ItensLevel_6
+  - first:
+      213: 764565356564908714
+    second: ItensLevel_7
+  - first:
+      213: 2533005058734027777
+    second: ItensLevel_8
+  - first:
+      213: -3346740650342645018
+    second: ItensLevel_9
+  - first:
+      213: -8620229090068873254
+    second: ItensLevel_10
+  - first:
+      213: -8407428966007445793
+    second: ItensLevel_11
+  - first:
+      213: -1012561579135742423
+    second: ItensLevel_12
+  - first:
+      213: -5486087272468636692
+    second: ItensLevel_13
+  - first:
+      213: -2480471427876871499
+    second: ItensLevel_14
+  - first:
+      213: -6968408958711980091
+    second: ItensLevel_15
+  - first:
+      213: -6651183843266375816
+    second: ItensLevel_16
+  - first:
+      213: -4933749396269948149
+    second: ItensLevel_17
+  - first:
+      213: 1921332095995878180
+    second: ItensLevel_18
+  - first:
+      213: -5583908520750213821
+    second: ItensLevel_19
+  - first:
+      213: -3394701743684994418
+    second: ItensLevel_20
+  - first:
+      213: 7268600462051893989
+    second: ItensLevel_21
+  - first:
+      213: -1382362987797748045
+    second: ItensLevel_22
+  - first:
+      213: 5642074956319355317
+    second: ItensLevel_23
+  - first:
+      213: 7766452375800785356
+    second: ItensLevel_24
+  - first:
+      213: 7283880380938361167
+    second: ItensLevel_25
+  - first:
+      213: 9048798471687531019
+    second: ItensLevel_26
+  - first:
+      213: -6294813509586508243
+    second: ItensLevel_27
+  - first:
+      213: 5503727100330726977
+    second: ItensLevel_28
+  - first:
+      213: -6987999813675134689
+    second: ItensLevel_29
+  - first:
+      213: -7380742122204871296
+    second: ItensLevel_30
+  - first:
+      213: -1511017437969642209
+    second: ItensLevel_31
+  - first:
+      213: -8870372702527279956
+    second: ItensLevel_32
+  - first:
+      213: 7274330296797284950
+    second: ItensLevel_33
+  - first:
+      213: -8319479796483476935
+    second: ItensLevel_34
+  - first:
+      213: -6156800484693646795
+    second: ItensLevel_35
+  - first:
+      213: -2689823566916383669
+    second: ItensLevel_36
+  - first:
+      213: -6707625524577246859
+    second: ItensLevel_37
+  - first:
+      213: -3215740104826070207
+    second: ItensLevel_38
+  - first:
+      213: 7752032523563156747
+    second: ItensLevel_39
+  - first:
+      213: -4582315210937402753
+    second: ItensLevel_40
+  - first:
+      213: 1896879781722763020
+    second: ItensLevel_41
+  - first:
+      213: 416201514621155128
+    second: ItensLevel_42
+  - first:
+      213: 6181797213198280680
+    second: ItensLevel_43
+  - first:
+      213: -9094745952149145848
+    second: ItensLevel_44
+  - first:
+      213: 8747682055438945112
+    second: ItensLevel_45
+  - first:
+      213: -3666172682928324156
+    second: ItensLevel_46
+  - first:
+      213: 685654865909174149
+    second: ItensLevel_47
+  - first:
+      213: 3186843416015063126
+    second: ItensLevel_48
+  - first:
+      213: 7404683638595813277
+    second: ItensLevel_49
+  - first:
+      213: 2679981663015881201
+    second: ItensLevel_50
+  - first:
+      213: 7598598165265402082
+    second: ItensLevel_51
+  - first:
+      213: 8375476650646109770
+    second: ItensLevel_52
+  - first:
+      213: 7644619666973860453
+    second: ItensLevel_53
+  - first:
+      213: 3397027794039496798
+    second: ItensLevel_54
+  - first:
+      213: 1676029616609498992
+    second: ItensLevel_55
+  - first:
+      213: 1687258170065987739
+    second: ItensLevel_56
+  - first:
+      213: -7730171259113809056
+    second: ItensLevel_57
+  - first:
+      213: -7470613029714707961
+    second: ItensLevel_58
+  - first:
+      213: -3774432195169090996
+    second: ItensLevel_59
+  - first:
+      213: -8779756248260216556
+    second: ItensLevel_60
+  - first:
+      213: 8019898520367465461
+    second: ItensLevel_61
+  - first:
+      213: 3800223642785868679
+    second: ItensLevel_62
+  - first:
+      213: -3578727520384266695
+    second: ItensLevel_63
+  - first:
+      213: -3999815562034549745
+    second: ItensLevel_64
+  - first:
+      213: 8964339674732888187
+    second: ItensLevel_65
+  - first:
+      213: 1655413732409392257
+    second: ItensLevel_66
+  - first:
+      213: 936186308296046215
+    second: ItensLevel_67
+  - first:
+      213: -8796442226051907611
+    second: ItensLevel_68
+  - first:
+      213: 2382165757442748486
+    second: ItensLevel_69
+  - first:
+      213: 7418412632553738968
+    second: ItensLevel_70
+  - first:
+      213: 2878852270801778417
+    second: ItensLevel_71
+  - first:
+      213: -2408070745147893604
+    second: ItensLevel_72
+  - first:
+      213: -3541936487333422376
+    second: ItensLevel_73
+  - first:
+      213: -5077549976852402793
+    second: ItensLevel_74
+  - first:
+      213: 3604831058952895853
+    second: ItensLevel_75
+  - first:
+      213: -3588200290394434072
+    second: ItensLevel_76
+  - first:
+      213: 3688671907402410455
+    second: ItensLevel_77
+  - first:
+      213: 8495571950815226308
+    second: ItensLevel_78
+  - first:
+      213: 1180334499491643302
+    second: ItensLevel_79
+  - first:
+      213: -5545324232274308137
+    second: ItensLevel_80
+  - first:
+      213: -5860504065047782106
+    second: ItensLevel_81
+  - first:
+      213: 6485919992364918768
+    second: ItensLevel_82
+  - first:
+      213: -931846793169781368
+    second: ItensLevel_83
+  - first:
+      213: 453419425259553551
+    second: ItensLevel_84
+  - first:
+      213: 8202915705076098079
+    second: ItensLevel_85
+  - first:
+      213: 3216796193286678618
+    second: ItensLevel_86
+  - first:
+      213: 5046031789984963620
+    second: ItensLevel_87
+  - first:
+      213: -1351733351250176675
+    second: ItensLevel_88
+  - first:
+      213: 3613377984615010166
+    second: ItensLevel_89
+  - first:
+      213: -7180000355233967874
+    second: ItensLevel_90
+  - first:
+      213: -3073767894845761802
+    second: ItensLevel_91
+  - first:
+      213: -1276539342916516280
+    second: ItensLevel_92
+  - first:
+      213: 1146596835310305913
+    second: ItensLevel_93
+  - first:
+      213: -465143591846327729
+    second: ItensLevel_94
+  - first:
+      213: -6854171496601036258
+    second: ItensLevel_95
+  - first:
+      213: -9052336802921735115
+    second: ItensLevel_96
+  - first:
+      213: -6815585577887706228
+    second: ItensLevel_97
+  - first:
+      213: 5314188842880704023
+    second: ItensLevel_98
+  - first:
+      213: -3832325242854913377
+    second: ItensLevel_99
+  - first:
+      213: -3332863370347471626
+    second: ItensLevel_100
+  - first:
+      213: 6738826735396778376
+    second: ItensLevel_101
+  - first:
+      213: -2919915991537005431
+    second: ItensLevel_102
+  - first:
+      213: 4114431612526124097
+    second: ItensLevel_103
+  - first:
+      213: -1083812817279454796
+    second: ItensLevel_104
+  - first:
+      213: 7575476177901811955
+    second: ItensLevel_105
+  - first:
+      213: -657320533436155237
+    second: ItensLevel_106
+  - first:
+      213: -2724177725189152081
+    second: ItensLevel_107
+  - first:
+      213: -5525930292187087645
+    second: ItensLevel_108
+  - first:
+      213: -5714890025275691407
+    second: ItensLevel_109
+  - first:
+      213: 5242908666453381127
+    second: ItensLevel_110
+  - first:
+      213: 7803101166238479023
+    second: ItensLevel_111
+  - first:
+      213: 7439602997576580938
+    second: ItensLevel_112
+  - first:
+      213: 6511941639889521457
+    second: ItensLevel_113
+  - first:
+      213: -1073092830915224504
+    second: ItensLevel_114
+  - first:
+      213: -499847130397655744
+    second: ItensLevel_115
+  - first:
+      213: 8893515035509503364
+    second: ItensLevel_116
+  - first:
+      213: -4532427946202947732
+    second: ItensLevel_117
+  - first:
+      213: -6456567029156738904
+    second: ItensLevel_118
+  - first:
+      213: 2387365412291476235
+    second: ItensLevel_119
+  - first:
+      213: -332103456740601656
+    second: ItensLevel_120
+  - first:
+      213: -5161676206672697685
+    second: ItensLevel_121
+  - first:
+      213: -589574899023411988
+    second: ItensLevel_122
+  - first:
+      213: -4817189254261072505
+    second: ItensLevel_123
+  - first:
+      213: 102467198451304432
+    second: ItensLevel_124
+  - first:
+      213: -5029012588977860312
+    second: ItensLevel_125
+  - first:
+      213: -5437292925982015745
+    second: ItensLevel_126
+  - first:
+      213: 2366877886320041357
+    second: ItensLevel_127
+  - first:
+      213: -2271587562604948802
+    second: ItensLevel_128
+  - first:
+      213: 4243850210885438408
+    second: ItensLevel_129
+  - first:
+      213: -1130314194665869029
+    second: ItensLevel_130
+  - first:
+      213: -8372452975390293332
+    second: ItensLevel_131
+  - first:
+      213: -660122568797616640
+    second: ItensLevel_132
+  - first:
+      213: -5094633942401403686
+    second: ItensLevel_133
+  - first:
+      213: -5761473129974983362
+    second: ItensLevel_134
+  - first:
+      213: -5074597762748060245
+    second: ItensLevel_135
+  - first:
+      213: -3827741847893525894
+    second: ItensLevel_136
+  - first:
+      213: -6923268389020972903
+    second: ItensLevel_137
+  - first:
+      213: 7639832745059514143
+    second: ItensLevel_138
+  - first:
+      213: -4231195522391418163
+    second: ItensLevel_139
+  - first:
+      213: 6764516950943041428
+    second: ItensLevel_140
+  - first:
+      213: 6068643898126294387
+    second: ItensLevel_141
+  - first:
+      213: 534017347994247541
+    second: ItensLevel_142
+  - first:
+      213: -5720464421620999280
+    second: ItensLevel_143
+  - first:
+      213: -539101698358251053
+    second: ItensLevel_144
+  - first:
+      213: -5795669078904097518
+    second: ItensLevel_145
+  - first:
+      213: 1053507159312298758
+    second: ItensLevel_146
+  - first:
+      213: 5101650624500943825
+    second: ItensLevel_147
+  - first:
+      213: -989913379995006187
+    second: ItensLevel_148
+  - first:
+      213: -4612308670969476584
+    second: ItensLevel_149
+  - first:
+      213: -3593496163017342434
+    second: ItensLevel_150
+  - first:
+      213: 8244584247850575937
+    second: ItensLevel_151
+  - first:
+      213: -7296914796537003992
+    second: ItensLevel_152
+  - first:
+      213: -608581758429202403
+    second: ItensLevel_153
+  - first:
+      213: -2549717535779607280
+    second: ItensLevel_154
+  - first:
+      213: -329499607500746419
+    second: ItensLevel_155
+  - first:
+      213: -3017723104937479681
+    second: ItensLevel_156
+  - first:
+      213: 3957735086625890101
+    second: ItensLevel_157
+  - first:
+      213: 2541640371142330598
+    second: ItensLevel_158
+  - first:
+      213: -7324562999104620667
+    second: ItensLevel_159
+  - first:
+      213: -6922937669299998854
+    second: ItensLevel_160
+  - first:
+      213: -4749849189242639779
+    second: ItensLevel_161
+  - first:
+      213: -1854667830003365715
+    second: ItensLevel_162
+  - first:
+      213: -4786553136950818864
+    second: ItensLevel_163
+  - first:
+      213: 5738553649912228443
+    second: ItensLevel_164
+  - first:
+      213: -5847998969882093600
+    second: ItensLevel_165
+  - first:
+      213: 3997454481327001831
+    second: ItensLevel_166
+  - first:
+      213: -724930451071422326
+    second: ItensLevel_167
+  - first:
+      213: -8365465800700157468
+    second: ItensLevel_168
+  - first:
+      213: 8130625787695187303
+    second: ItensLevel_169
+  - first:
+      213: 5143430554478781885
+    second: ItensLevel_170
+  - first:
+      213: -5764001888193464754
+    second: ItensLevel_171
+  - first:
+      213: 6211521206043611833
+    second: ItensLevel_172
+  - first:
+      213: -2076434869333174781
+    second: ItensLevel_173
+  - first:
+      213: -4078108345804091747
+    second: ItensLevel_174
+  - first:
+      213: -1815661860057803651
+    second: ItensLevel_175
+  - first:
+      213: 6106287604536649914
+    second: ItensLevel_176
+  - first:
+      213: -7119483710709865936
+    second: ItensLevel_177
+  - first:
+      213: 883249051896959438
+    second: ItensLevel_178
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ItensLevel_0
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 253
+        width: 34
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aea36f778735ae30800000000000000
+      internalID: 4514075256606142114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_1
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 249
+        width: 34
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b91f61720b3008650800000000000000
+      internalID: 6232985939385708955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_2
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 221
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69d2e9c61fadfc810800000000000000
+      internalID: 1787888307533655446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_3
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 252
+        width: 34
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98dfd6583ce0b2a20800000000000000
+      internalID: 3038538606511521161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_4
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 193
+        width: 57
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe1d202e7acc37590800000000000000
+      internalID: -7677567918313123345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_StreetLight
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 78
+        width: 17
+        height: 177
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bc053201f6c77ae0800000000000000
+      internalID: -1551552808179397453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_6
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 242
+        width: 34
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13d9916dcc09d5110800000000000000
+      internalID: 1251315480918596913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_7
+      rect:
+        serializedVersion: 2
+        x: 1252
+        y: 241
+        width: 63
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaa0f9514284c9a00800000000000000
+      internalID: 764565356564908714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_8
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 240
+        width: 62
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 104fb143eaa072320800000000000000
+      internalID: 2533005058734027777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_9
+      rect:
+        serializedVersion: 2
+        x: 1387
+        y: 238
+        width: 66
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e287fc3c1dfd81d0800000000000000
+      internalID: -3346740650342645018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_10
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 236
+        width: 96
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adfb4f3805bce5880800000000000000
+      internalID: -8620229090068873254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_11
+      rect:
+        serializedVersion: 2
+        x: 1554
+        y: 233
+        width: 112
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd6ebce56efc25b80800000000000000
+      internalID: -8407428966007445793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_12
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 166
+        width: 40
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92ec76acb98a2f1f0800000000000000
+      internalID: -1012561579135742423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_13
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 166
+        width: 40
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceb17b531b08dd3b0800000000000000
+      internalID: -5486087272468636692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_14
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 166
+        width: 40
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b2a4e1e068939dd0800000000000000
+      internalID: -2480471427876871499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_15
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 227
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cf9256e8fc3b4f90800000000000000
+      internalID: -6968408958711980091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_16
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 214
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87f4a46b88f32b3a0800000000000000
+      internalID: -6651183843266375816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_17
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 195
+        width: 17
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b032880701dc78bb0800000000000000
+      internalID: -4933749396269948149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_18
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 222
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42b14659c51f9aa10800000000000000
+      internalID: 1921332095995878180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_19
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 207
+        width: 28
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 345186209c8f182b0800000000000000
+      internalID: -5583908520750213821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_20
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 223
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8ab14100c893e0d0800000000000000
+      internalID: -3394701743684994418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_21
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 218
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e2e7da0c914fd460800000000000000
+      internalID: 7268600462051893989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_22
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 208
+        width: 29
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b6eaa9cf2cd0dce0800000000000000
+      internalID: -1382362987797748045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_23
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 216
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b1fa8f974dac4e40800000000000000
+      internalID: 5642074956319355317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_24
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 201
+        width: 49
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc92890994bf7cb60800000000000000
+      internalID: 7766452375800785356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_25
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 233
+        width: 42
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4994446d9a851560800000000000000
+      internalID: 7283880380938361167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_26
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 224
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0a6805744ac39d70800000000000000
+      internalID: 9048798471687531019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_27
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 200
+        width: 14
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2624c1e67454a8a0800000000000000
+      internalID: -6294813509586508243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_28
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 205
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14657e343aa216c40800000000000000
+      internalID: 5503727100330726977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_29
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 219
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f11d5678133a50f90800000000000000
+      internalID: -6987999813675134689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_30
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 203
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 085473b0526529990800000000000000
+      internalID: -7380742122204871296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_31
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 193
+        width: 14
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1d066855a9c70be0800000000000000
+      internalID: -1511017437969642209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_32
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 206
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cac2a88360b16e480800000000000000
+      internalID: -8870372702527279956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_33
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 178
+        width: 14
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65ac6772ddc93f460800000000000000
+      internalID: 7274330296797284950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_34
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 195
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 932309e14354b8c80800000000000000
+      internalID: -8319479796483476935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_35
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 187
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 532e1ec4496ae8aa0800000000000000
+      internalID: -6156800484693646795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_36
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 181
+        width: 14
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4c897997b3dbaad0800000000000000
+      internalID: -2689823566916383669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_37
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 215
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 571ea39bf1ab9e2a0800000000000000
+      internalID: -6707625524577246859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_38
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 203
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14b5dd199656f53d0800000000000000
+      internalID: -3215740104826070207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_39
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 168
+        width: 14
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b05c1461280c49b60800000000000000
+      internalID: 7752032523563156747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_40
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 194
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7af43308985860c0800000000000000
+      internalID: -4582315210937402753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_41
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 185
+        width: 27
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0fa4338c12135a10800000000000000
+      internalID: 1896879781722763020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_42
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 195
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83739f98215a6c500800000000000000
+      internalID: 416201514621155128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_43
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 202
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e7ee2610d72ac550800000000000000
+      internalID: 6181797213198280680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_44
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 194
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8077ab71eb8f8c180800000000000000
+      internalID: -9094745952149145848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_45
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 191
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85b4f727b72066970800000000000000
+      internalID: 8747682055438945112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_46
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 193
+        width: 35
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c101dc7e532f1dc0800000000000000
+      internalID: -3666172682928324156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_47
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 193
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58fc801c77fe38900800000000000000
+      internalID: 685654865909174149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_Gate
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 84
+        width: 162
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 658ce56c331f93c20800000000000000
+      internalID: 3186843416015063126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_Three1
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 86
+        width: 66
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9f76a0a988b2c660800000000000000
+      internalID: 7404683638595813277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_Three2
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 87
+        width: 66
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f94f949f15313520800000000000000
+      internalID: 2679981663015881201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_51
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 178
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e8449fa5c4a37960800000000000000
+      internalID: 7598598165265402082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_52
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 154
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4ef65a73abab3470800000000000000
+      internalID: 8375476650646109770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_53
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 180
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56221fc8515271a60800000000000000
+      internalID: 7644619666973860453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_54
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 178
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e506adbc7caa42f20800000000000000
+      internalID: 3397027794039496798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_55
+      rect:
+        serializedVersion: 2
+        x: 1557
+        y: 169
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0771b0b6e04724710800000000000000
+      internalID: 1676029616609498992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_56
+      rect:
+        serializedVersion: 2
+        x: 1581
+        y: 169
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b98a82fbd585a6710800000000000000
+      internalID: 1687258170065987739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_57
+      rect:
+        serializedVersion: 2
+        x: 1607
+        y: 174
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06b569f223ae8b490800000000000000
+      internalID: -7730171259113809056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_58
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 145
+        width: 14
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70a337dc70d035890800000000000000
+      internalID: -7470613029714707961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_59
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 164
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4206229ae58e9bc0800000000000000
+      internalID: -3774432195169090996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_60
+      rect:
+        serializedVersion: 2
+        x: 1615
+        y: 168
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 419fee7953a082680800000000000000
+      internalID: -8779756248260216556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_61
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 140
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f30f2986376c4f60800000000000000
+      internalID: 8019898520367465461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_62
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 141
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78bea47c44b1db430800000000000000
+      internalID: 3800223642785868679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_63
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 136
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93ec497f74ec55ec0800000000000000
+      internalID: -3578727520384266695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_64
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 144
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0ce9d130fccd78c0800000000000000
+      internalID: -3999815562034549745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_65
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 141
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b700566607bb76c70800000000000000
+      internalID: 8964339674732888187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_66
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 132
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18cb094d40639f610800000000000000
+      internalID: 1655413732409392257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_67
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 132
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 786f19dbc700efc00800000000000000
+      internalID: 936186308296046215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_68
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 84
+        width: 31
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5effde4a662cce580800000000000000
+      internalID: -8796442226051907611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_69
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 122
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 640797892272f0120800000000000000
+      internalID: 2382165757442748486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_70
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 124
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d2d2a02cfe73f660800000000000000
+      internalID: 7418412632553738968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_71
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 124
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f677f133ecb3f720800000000000000
+      internalID: 2878852270801778417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_72
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 124
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9813717a60d49ed0800000000000000
+      internalID: -2408070745147893604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_73
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 122
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8da1f7fd78388dec0800000000000000
+      internalID: -3541936487333422376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_74
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 124
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79d6b64b23be889b0800000000000000
+      internalID: -5077549976852402793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_75
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 124
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6dbe28bfbee60230800000000000000
+      internalID: 3604831058952895853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_76
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 124
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e51614d8d6243ec0800000000000000
+      internalID: -3588200290394434072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_77
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 124
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d9eead6e8bc03330800000000000000
+      internalID: 3688671907402410455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_78
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 124
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c92d148da556e570800000000000000
+      internalID: 8495571950815226308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_79
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 124
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6af765e39f3616010800000000000000
+      internalID: 1180334499491643302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_80
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 124
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d39ceabdfc0b03b0800000000000000
+      internalID: -5545324232274308137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_81
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 124
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62d18166a9e4baea0800000000000000
+      internalID: -5860504065047782106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_82
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 124
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f7e3828edd920a50800000000000000
+      internalID: 6485919992364918768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_83
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 124
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88d370c574a6113f0800000000000000
+      internalID: -931846793169781368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_84
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 124
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f038bd0a09eda4600800000000000000
+      internalID: 453419425259553551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_85
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 124
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f14a8837f5c96d170800000000000000
+      internalID: 8202915705076098079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_86
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 124
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a586eaf281b54ac20800000000000000
+      internalID: 3216796193286678618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_87
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 124
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42cd16f8d2b170640800000000000000
+      internalID: 5046031789984963620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_88
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 124
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d555fa7cdadad3de0800000000000000
+      internalID: -1351733351250176675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_89
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 124
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67fc13ce12c452230800000000000000
+      internalID: 3613377984615010166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_90
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 124
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef0d91bd7b38b5c90800000000000000
+      internalID: -7180000355233967874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_91
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 124
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f6d7b99268c755d0800000000000000
+      internalID: -3073767894845761802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_92
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 124
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84686a32b32d84ee0800000000000000
+      internalID: -1276539342916516280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_93
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 122
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 972024d2fb789ef00800000000000000
+      internalID: 1146596835310305913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_94
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 124
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4a437e1e5a7b89f0800000000000000
+      internalID: -465143591846327729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_95
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 124
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1adc7bb65711e0a0800000000000000
+      internalID: -6854171496601036258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_96
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 124
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53c97aa93a3af5280800000000000000
+      internalID: -9052336802921735115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_97
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 124
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c835ab5070d2a61a0800000000000000
+      internalID: -6815585577887706228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_98
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 124
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71e9f39c89acfb940800000000000000
+      internalID: 5314188842880704023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_99
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 124
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9aced30f78d0dac0800000000000000
+      internalID: -3832325242854913377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_100
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 124
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fc17854c6a4fb1d0800000000000000
+      internalID: -3332863370347471626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_101
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 124
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 881fa36463f158d50800000000000000
+      internalID: 6738826735396778376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_102
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 124
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98c447640ef5a77d0800000000000000
+      internalID: -2919915991537005431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_103
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 124
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14cd14d90c5691930800000000000000
+      internalID: 4114431612526124097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_104
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 124
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b1fa072cf585f0f0800000000000000
+      internalID: -1083812817279454796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_105
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 124
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f8754c727f712960800000000000000
+      internalID: 7575476177901811955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_106
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 124
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9ab7fc157ab0e6f0800000000000000
+      internalID: -657320533436155237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_107
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 124
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa2a111dac6c13ad0800000000000000
+      internalID: -2724177725189152081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_108
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 124
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ec3e984da3ff43b0800000000000000
+      internalID: -5525930292187087645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_109
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 124
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17ee4010dc1a0b0b0800000000000000
+      internalID: -5714890025275691407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_110
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 124
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70055cd67ad82c840800000000000000
+      internalID: 5242908666453381127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_111
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 124
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa2b4180b2f2a4c60800000000000000
+      internalID: 7803101166238479023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_112
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 124
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4fbb747287ce3760800000000000000
+      internalID: 7439602997576580938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_113
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 124
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13b80b37b601f5a50800000000000000
+      internalID: 6511941639889521457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_114
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 124
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84c974a71cb9b11f0800000000000000
+      internalID: -1073092830915224504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_115
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 124
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04d36a6eeaf2019f0800000000000000
+      internalID: -499847130397655744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_116
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 124
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 485b3201ecc1c6b70800000000000000
+      internalID: 8893515035509503364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_117
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 124
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6f1588fbc49911c0800000000000000
+      internalID: -4532427946202947732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_118
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 124
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a80d9ece7aa566a0800000000000000
+      internalID: -6456567029156738904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_119
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 124
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0bffa49130a12120800000000000000
+      internalID: 2387365412291476235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_120
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 124
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c01c486aa1246bf0800000000000000
+      internalID: -332103456740601656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_121
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 124
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba620b776da0e58b0800000000000000
+      internalID: -5161676206672697685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_122
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 124
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce40937c0c861d7f0800000000000000
+      internalID: -589574899023411988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_123
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 124
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78d90f355e7e52db0800000000000000
+      internalID: -4817189254261072505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_124
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 122
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f7c1d4cf590c6100800000000000000
+      internalID: 102467198451304432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_125
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 124
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 821d107f1bb553ab0800000000000000
+      internalID: -5029012588977860312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_126
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 124
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffef81f44eada84b0800000000000000
+      internalID: -5437292925982015745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_127
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 124
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8d55d8b5e6d8d020800000000000000
+      internalID: 2366877886320041357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_128
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 122
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb29cbea523b970e0800000000000000
+      internalID: -2271587562604948802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_129
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 124
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cb0bcb284f25ea30800000000000000
+      internalID: 4243850210885438408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_130
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 122
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b11fb568a315050f0800000000000000
+      internalID: -1130314194665869029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_131
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 35
+        width: 42
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca20337c0621fcb80800000000000000
+      internalID: -8372452975390293332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_132
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 21
+        width: 33
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 006899a6506c6d6f0800000000000000
+      internalID: -660122568797616640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_133
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 20
+        width: 35
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad434820c693c49b0800000000000000
+      internalID: -5094633942401403686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_134
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 35
+        width: 66
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3512e0c6b22b00b0800000000000000
+      internalID: -5761473129974983362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_135
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 21
+        width: 31
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bade86d98386399b0800000000000000
+      internalID: -5074597762748060245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_136
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 34
+        width: 34
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7ab860d11121eac0800000000000000
+      internalID: -3827741847893525894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_137
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 20
+        width: 31
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 998c6bbc41c9bef90800000000000000
+      internalID: -6923268389020972903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_138
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 21
+        width: 31
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f177ba07763260a60800000000000000
+      internalID: 7639832745059514143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_139
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 21
+        width: 31
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcad2a81716c745c0800000000000000
+      internalID: -4231195522391418163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_140
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 21
+        width: 31
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4978112b35460ed50800000000000000
+      internalID: 6764516950943041428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_141
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 21
+        width: 31
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37dd828e877283450800000000000000
+      internalID: 6068643898126294387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_Fence
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 34
+        width: 34
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 571e71bd2f5396700800000000000000
+      internalID: 534017347994247541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_143
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 73
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09b1507bae3dc90b0800000000000000
+      internalID: -5720464421620999280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_144
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 78
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d1fb839cd9b488f0800000000000000
+      internalID: -539101698358251053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_145
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 87
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 215b434fda5a19fa0800000000000000
+      internalID: -5795669078904097518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_146
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 99
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 603f32ffd2fce9e00800000000000000
+      internalID: 1053507159312298758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_147
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 33
+        width: 34
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1db47899634bcc640800000000000000
+      internalID: 5101650624500943825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_148
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 34
+        width: 36
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51bcdf2960f1342f0800000000000000
+      internalID: -989913379995006187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_149
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 21
+        width: 31
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a096863b9cdffb0800000000000000
+      internalID: -4612308670969476584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_150
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 21
+        width: 32
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e124f956746512ec0800000000000000
+      internalID: -3593496163017342434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_151
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 33
+        width: 38
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1482ae511b5aa6270800000000000000
+      internalID: 8244584247850575937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_152
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 60
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 820ce1c37a62cba90800000000000000
+      internalID: -7296914796537003992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_153
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 75
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d187b087d12ed87f0800000000000000
+      internalID: -608581758429202403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_154
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 64
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01da54209659d9cd0800000000000000
+      internalID: -2549717535779607280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_155
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 69
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d41994d4ad16d6bf0800000000000000
+      internalID: -329499607500746419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_156
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 70
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff176bb13d4ee16d0800000000000000
+      internalID: -3017723104937479681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_157
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 74
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53f9f61a713bce630800000000000000
+      internalID: 3957735086625890101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_158
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 75
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e80bbc8378b54320800000000000000
+      internalID: 2541640371142330598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_159
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 0
+        width: 34
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 587366f62cce95a90800000000000000
+      internalID: -7324562999104620667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_160
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 0
+        width: 34
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7fe33b7ed8ccef90800000000000000
+      internalID: -6922937669299998854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_161
+      rect:
+        serializedVersion: 2
+        x: 1558
+        y: 0
+        width: 36
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5ae3820455251eb0800000000000000
+      internalID: -4749849189242639779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_162
+      rect:
+        serializedVersion: 2
+        x: 1596
+        y: 0
+        width: 46
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da80e406f65e246e0800000000000000
+      internalID: -1854667830003365715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_163
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 60
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d7c38d384fb29db0800000000000000
+      internalID: -4786553136950818864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_164
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 28
+        width: 43
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5a2a83f32073af40800000000000000
+      internalID: 5738553649912228443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_PoliceCar
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 10
+        width: 162
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e7d351cbebb7dea0800000000000000
+      internalID: -5847998969882093600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_166
+      rect:
+        serializedVersion: 2
+        x: 1418
+        y: 41
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e01a4ddbafc97730800000000000000
+      internalID: 3997454481327001831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_167
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 41
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a803609789780f5f0800000000000000
+      internalID: -724930451071422326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_168
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 25
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e1a6982d25e7eb80800000000000000
+      internalID: -8365465800700157468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_169
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 38
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 765c3357319c5d070800000000000000
+      internalID: 8130625787695187303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_170
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 24
+        width: 40
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db5299696d2216740800000000000000
+      internalID: 5143430554478781885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_171
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 36
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e463c8952d62200b0800000000000000
+      internalID: -5764001888193464754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_172
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 23
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b2190970a1c33650800000000000000
+      internalID: 6211521206043611833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_173
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 29
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 306592edc750f23e0800000000000000
+      internalID: -2076434869333174781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_174
+      rect:
+        serializedVersion: 2
+        x: 1399
+        y: 41
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9e8ac4f016a767c0800000000000000
+      internalID: -4078108345804091747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_175
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 21
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d74970778297dc6e0800000000000000
+      internalID: -1815661860057803651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_176
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 13
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab827cc4934edb450800000000000000
+      internalID: 6106287604536649914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_177
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 4
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03265f62943823d90800000000000000
+      internalID: -7119483710709865936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ItensLevel_Wheel
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 10
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec1d482455ee14c00800000000000000
+      internalID: 883249051896959438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3b6b7bacd0c8e1440afbbedf8ea20f38
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ItensLevel_0: 4514075256606142114
+      ItensLevel_1: 6232985939385708955
+      ItensLevel_10: -8620229090068873254
+      ItensLevel_100: -3332863370347471626
+      ItensLevel_101: 6738826735396778376
+      ItensLevel_102: -2919915991537005431
+      ItensLevel_103: 4114431612526124097
+      ItensLevel_104: -1083812817279454796
+      ItensLevel_105: 7575476177901811955
+      ItensLevel_106: -657320533436155237
+      ItensLevel_107: -2724177725189152081
+      ItensLevel_108: -5525930292187087645
+      ItensLevel_109: -5714890025275691407
+      ItensLevel_11: -8407428966007445793
+      ItensLevel_110: 5242908666453381127
+      ItensLevel_111: 7803101166238479023
+      ItensLevel_112: 7439602997576580938
+      ItensLevel_113: 6511941639889521457
+      ItensLevel_114: -1073092830915224504
+      ItensLevel_115: -499847130397655744
+      ItensLevel_116: 8893515035509503364
+      ItensLevel_117: -4532427946202947732
+      ItensLevel_118: -6456567029156738904
+      ItensLevel_119: 2387365412291476235
+      ItensLevel_12: -1012561579135742423
+      ItensLevel_120: -332103456740601656
+      ItensLevel_121: -5161676206672697685
+      ItensLevel_122: -589574899023411988
+      ItensLevel_123: -4817189254261072505
+      ItensLevel_124: 102467198451304432
+      ItensLevel_125: -5029012588977860312
+      ItensLevel_126: -5437292925982015745
+      ItensLevel_127: 2366877886320041357
+      ItensLevel_128: -2271587562604948802
+      ItensLevel_129: 4243850210885438408
+      ItensLevel_13: -5486087272468636692
+      ItensLevel_130: -1130314194665869029
+      ItensLevel_131: -8372452975390293332
+      ItensLevel_132: -660122568797616640
+      ItensLevel_133: -5094633942401403686
+      ItensLevel_134: -5761473129974983362
+      ItensLevel_135: -5074597762748060245
+      ItensLevel_136: -3827741847893525894
+      ItensLevel_137: -6923268389020972903
+      ItensLevel_138: 7639832745059514143
+      ItensLevel_139: -4231195522391418163
+      ItensLevel_14: -2480471427876871499
+      ItensLevel_140: 6764516950943041428
+      ItensLevel_141: 6068643898126294387
+      ItensLevel_143: -5720464421620999280
+      ItensLevel_144: -539101698358251053
+      ItensLevel_145: -5795669078904097518
+      ItensLevel_146: 1053507159312298758
+      ItensLevel_147: 5101650624500943825
+      ItensLevel_148: -989913379995006187
+      ItensLevel_149: -4612308670969476584
+      ItensLevel_15: -6968408958711980091
+      ItensLevel_150: -3593496163017342434
+      ItensLevel_151: 8244584247850575937
+      ItensLevel_152: -7296914796537003992
+      ItensLevel_153: -608581758429202403
+      ItensLevel_154: -2549717535779607280
+      ItensLevel_155: -329499607500746419
+      ItensLevel_156: -3017723104937479681
+      ItensLevel_157: 3957735086625890101
+      ItensLevel_158: 2541640371142330598
+      ItensLevel_159: -7324562999104620667
+      ItensLevel_16: -6651183843266375816
+      ItensLevel_160: -6922937669299998854
+      ItensLevel_161: -4749849189242639779
+      ItensLevel_162: -1854667830003365715
+      ItensLevel_163: -4786553136950818864
+      ItensLevel_164: 5738553649912228443
+      ItensLevel_166: 3997454481327001831
+      ItensLevel_167: -724930451071422326
+      ItensLevel_168: -8365465800700157468
+      ItensLevel_169: 8130625787695187303
+      ItensLevel_17: -4933749396269948149
+      ItensLevel_170: 5143430554478781885
+      ItensLevel_171: -5764001888193464754
+      ItensLevel_172: 6211521206043611833
+      ItensLevel_173: -2076434869333174781
+      ItensLevel_174: -4078108345804091747
+      ItensLevel_175: -1815661860057803651
+      ItensLevel_176: 6106287604536649914
+      ItensLevel_177: -7119483710709865936
+      ItensLevel_18: 1921332095995878180
+      ItensLevel_19: -5583908520750213821
+      ItensLevel_2: 1787888307533655446
+      ItensLevel_20: -3394701743684994418
+      ItensLevel_21: 7268600462051893989
+      ItensLevel_22: -1382362987797748045
+      ItensLevel_23: 5642074956319355317
+      ItensLevel_24: 7766452375800785356
+      ItensLevel_25: 7283880380938361167
+      ItensLevel_26: 9048798471687531019
+      ItensLevel_27: -6294813509586508243
+      ItensLevel_28: 5503727100330726977
+      ItensLevel_29: -6987999813675134689
+      ItensLevel_3: 3038538606511521161
+      ItensLevel_30: -7380742122204871296
+      ItensLevel_31: -1511017437969642209
+      ItensLevel_32: -8870372702527279956
+      ItensLevel_33: 7274330296797284950
+      ItensLevel_34: -8319479796483476935
+      ItensLevel_35: -6156800484693646795
+      ItensLevel_36: -2689823566916383669
+      ItensLevel_37: -6707625524577246859
+      ItensLevel_38: -3215740104826070207
+      ItensLevel_39: 7752032523563156747
+      ItensLevel_4: -7677567918313123345
+      ItensLevel_40: -4582315210937402753
+      ItensLevel_41: 1896879781722763020
+      ItensLevel_42: 416201514621155128
+      ItensLevel_43: 6181797213198280680
+      ItensLevel_44: -9094745952149145848
+      ItensLevel_45: 8747682055438945112
+      ItensLevel_46: -3666172682928324156
+      ItensLevel_47: 685654865909174149
+      ItensLevel_51: 7598598165265402082
+      ItensLevel_52: 8375476650646109770
+      ItensLevel_53: 7644619666973860453
+      ItensLevel_54: 3397027794039496798
+      ItensLevel_55: 1676029616609498992
+      ItensLevel_56: 1687258170065987739
+      ItensLevel_57: -7730171259113809056
+      ItensLevel_58: -7470613029714707961
+      ItensLevel_59: -3774432195169090996
+      ItensLevel_6: 1251315480918596913
+      ItensLevel_60: -8779756248260216556
+      ItensLevel_61: 8019898520367465461
+      ItensLevel_62: 3800223642785868679
+      ItensLevel_63: -3578727520384266695
+      ItensLevel_64: -3999815562034549745
+      ItensLevel_65: 8964339674732888187
+      ItensLevel_66: 1655413732409392257
+      ItensLevel_67: 936186308296046215
+      ItensLevel_68: -8796442226051907611
+      ItensLevel_69: 2382165757442748486
+      ItensLevel_7: 764565356564908714
+      ItensLevel_70: 7418412632553738968
+      ItensLevel_71: 2878852270801778417
+      ItensLevel_72: -2408070745147893604
+      ItensLevel_73: -3541936487333422376
+      ItensLevel_74: -5077549976852402793
+      ItensLevel_75: 3604831058952895853
+      ItensLevel_76: -3588200290394434072
+      ItensLevel_77: 3688671907402410455
+      ItensLevel_78: 8495571950815226308
+      ItensLevel_79: 1180334499491643302
+      ItensLevel_8: 2533005058734027777
+      ItensLevel_80: -5545324232274308137
+      ItensLevel_81: -5860504065047782106
+      ItensLevel_82: 6485919992364918768
+      ItensLevel_83: -931846793169781368
+      ItensLevel_84: 453419425259553551
+      ItensLevel_85: 8202915705076098079
+      ItensLevel_86: 3216796193286678618
+      ItensLevel_87: 5046031789984963620
+      ItensLevel_88: -1351733351250176675
+      ItensLevel_89: 3613377984615010166
+      ItensLevel_9: -3346740650342645018
+      ItensLevel_90: -7180000355233967874
+      ItensLevel_91: -3073767894845761802
+      ItensLevel_92: -1276539342916516280
+      ItensLevel_93: 1146596835310305913
+      ItensLevel_94: -465143591846327729
+      ItensLevel_95: -6854171496601036258
+      ItensLevel_96: -9052336802921735115
+      ItensLevel_97: -6815585577887706228
+      ItensLevel_98: 5314188842880704023
+      ItensLevel_99: -3832325242854913377
+      ItensLevel_Fence: 534017347994247541
+      ItensLevel_Gate: 3186843416015063126
+      ItensLevel_PoliceCar: -5847998969882093600
+      ItensLevel_StreetLight: -1551552808179397453
+      ItensLevel_Three1: 7404683638595813277
+      ItensLevel_Three2: 2679981663015881201
+      ItensLevel_Wheel: 883249051896959438
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

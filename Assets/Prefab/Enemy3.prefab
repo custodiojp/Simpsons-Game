@@ -10,12 +10,11 @@ GameObject:
   m_Component:
   - component: {fileID: 7555735404698726185}
   - component: {fileID: 3203227856733579958}
-  - component: {fileID: 1530760795827568380}
   - component: {fileID: 5920555574047043844}
   - component: {fileID: 9189428060101897136}
   - component: {fileID: 650328487468318245}
   - component: {fileID: 1612018341732671412}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Enemy3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -97,19 +96,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
---- !u!114 &1530760795827568380
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 438244662442711840}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0dbaa7161a389524a9aa9111a9ea2ae7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
-  health: 2
 --- !u!61 &5920555574047043844
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -182,7 +168,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!95 &650328487468318245
 Animator:
   serializedVersion: 7
@@ -218,12 +204,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAI
   player: {fileID: 0}
-  detectionRange: 10
+  detectionRange: 20
   moveSpeed: 3.5
-  stopDistance: 1.5
-  attackRange: 3.5
+  stopDistance: 2
+  attackRange: 3
   attackDamage: 1
   attackCooldown: 1.2
+  attackWindup: 1
+  attackRecovery: 0.3
   rb: {fileID: 0}
   sprite: {fileID: 0}
   anim: {fileID: 0}
@@ -234,5 +222,8 @@ MonoBehaviour:
   groundLayer:
     serializedVersion: 2
     m_Bits: 64
-  attackWindup: 1
-  attackRecovery: 0.3
+  foodPrefab: {fileID: 184671221441069451, guid: a038c826479bf0b41840bf080a163dd4, type: 3}
+  foodDropChance: 35
+  deathDelay: 0.3
+  blinkCount: 2
+  blinkInterval: 0.1
