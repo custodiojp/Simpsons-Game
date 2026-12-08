@@ -324,7 +324,7 @@ Transform:
   m_GameObject: {fileID: 79284579}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -38.446987, y: -3.8731802, z: -10}
+  m_LocalPosition: {x: -40.589478, y: -3.8456101, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -610,7 +610,7 @@ Transform:
   m_GameObject: {fileID: 104334005}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -47.70233, y: -5.2502203, z: -10}
+  m_LocalPosition: {x: -46.49233, y: -5.2502203, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -964,7 +964,7 @@ Transform:
   m_GameObject: {fileID: 228170743}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 19.35, y: -0.9015298, z: 0}
+  m_LocalPosition: {x: 23.71, y: -0.9015298, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1120,7 +1120,7 @@ Transform:
   m_GameObject: {fileID: 368213166}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -5.26972, y: -0.9015298, z: 0}
+  m_LocalPosition: {x: -4.67, y: -0.9015298, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1203,7 +1203,7 @@ Transform:
   m_GameObject: {fileID: 395969986}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -6.48, y: 0.43, z: 0}
+  m_LocalPosition: {x: -6.55, y: 0.4, z: 0}
   m_LocalScale: {x: 1.1555084, y: 1.1266207, z: 1.1555084}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1256,7 +1256,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 2012237760276280222, guid: 52bf1fbd3c4200e43a12c6dff04858e2, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -1447,7 +1447,7 @@ GameObject:
   - component: {fileID: 515364101}
   - component: {fileID: 515364100}
   - component: {fileID: 515364099}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Peter
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1525,7 +1525,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: -0.0032559037, y: 0.045581996}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -1535,7 +1535,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 0.58976245, y: 1.0130233}
   m_EdgeRadius: 0
 --- !u!114 &515364101
 MonoBehaviour:
@@ -1549,30 +1549,30 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9b63e326c2abb744cbc39ecd15413f76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAI
-  player: {fileID: 0}
+  player: {fileID: 1822453070}
   useEntry: 0
   entryTarget: {fileID: 0}
   entryAxis: 0
   entrySpeed: 3
   entryTolerance: 0.05
-  detectionRange: 5
+  detectionRange: 15
   moveSpeed: 2.5
   stopDistance: 1
-  attackRange: 1.2
+  attackRange: 3
   attackDamage: 1
   attackCooldown: 1.5
-  attackWindup: 0.4
-  attackRecovery: 0.3
+  attackWindup: 0.8
+  attackRecovery: 0.5
   rb: {fileID: 0}
   sprite: {fileID: 0}
   anim: {fileID: 0}
-  knockbackForce: 5
-  knockbackUpForce: 2
-  knockbackDuration: 0.25
+  knockbackForce: 6
+  knockbackUpForce: 6
+  knockbackDuration: 1
   health: 5
   groundLayer:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 64
   foodPrefab: {fileID: 0}
   foodDropChance: 35
   deathDelay: 0.5
@@ -1604,7 +1604,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!212 &515364103
 SpriteRenderer:
   serializedVersion: 3
@@ -1975,12 +1975,12 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: 0.7772169, y: 6.1669536}
-      - {x: -9.447737, y: 6.267729}
+    - - {x: 1.0835733, y: 5.1866117}
+      - {x: -9.631554, y: 5.1648436}
       - {x: -39.842728, y: 5.625289}
       - {x: -39.707756, y: -4.9339337}
-      - {x: 41.144207, y: -4.9861455}
-      - {x: 41.730026, y: 6.3377466}
+      - {x: 49.627525, y: -4.771379}
+      - {x: 49.730118, y: 5.1565256}
   m_UseDelaunayMesh: 1
 --- !u!1 &768086058
 GameObject:
@@ -2043,7 +2043,7 @@ Transform:
   m_GameObject: {fileID: 793577639}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 1.55, y: -0.9015298, z: 0}
+  m_LocalPosition: {x: 3.18, y: -0.9015298, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3464,7 +3464,7 @@ Transform:
   m_GameObject: {fileID: 1822453069}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -48.63, y: -2.3, z: 0}
+  m_LocalPosition: {x: -47.42, y: -2.3, z: 0}
   m_LocalScale: {x: 6.807289, y: 5.090665, z: 2.959689}
   m_ConstrainProportionsScale: 0
   m_Children:
