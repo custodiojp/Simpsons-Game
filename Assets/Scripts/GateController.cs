@@ -10,11 +10,21 @@ public class GateController : MonoBehaviour
     [SerializeField] private float alturaAbertura = 3f;
     [SerializeField] private float velocidade = 2f;
 
+    [Header("Aparição do Inimigo (Opcional)")]
+    [SerializeField] private GameObject enemyPrefab;
+    [SerializeField] private Transform enemySpawnPoint;
+    [SerializeField] private float enemySpawnDelay = 1f;
+
+    [Header("Entrada do Inimigo (Opcional)")]
+    [SerializeField] private bool ativarEntrada = true;
+    [SerializeField] private Transform enemyEntryTarget;
+
     private Vector3 posicaoInicial;
     private bool playerPerto;
     private bool aberto;
     private bool movendo;
 
+    private Transform playerTransform;
     private InteractionPrompt prompt;
 
     private void Start()
@@ -30,9 +40,14 @@ public class GateController : MonoBehaviour
                 Keyboard.current.eKey.wasPressedThisFrame)
             {
                 if (prompt != null)
-                    prompt.Hide();
+    prompt.Hide();
 
-                StartCoroutine(AbrirPortao());
+// Faz o inimigo aparecer imediatamente.
+if (enemyPrefab != null)
+    StartCoroutine(SpawnEnemyAfterDelay());
+
+// Começa a abrir o portão.
+StartCoroutine(AbrirPortao());
             }
         }
     }
@@ -56,8 +71,46 @@ public class GateController : MonoBehaviour
         }
 
         portao.position = destino;
+
         aberto = true;
-        movendo = false;
+movendo = false;
+    }
+
+    private IEnumerator SpawnEnemyAfterDelay()
+    {
+        yield return new WaitForSeconds(enemySpawnDelay);
+
+        if (enemySpawnPoint == null)
+        {
+            Debug.LogError("Enemy Spawn Point não foi atribuído!");
+            yield break;
+        }
+
+        // Cria o inimigo na posição de saída.
+        GameObject enemy = Instantiate(
+            enemyPrefab,
+            enemySpawnPoint.position,
+            enemySpawnPoint.rotation
+        );
+
+        EnemyAI enemyAI = enemy.GetComponent<EnemyAI>();
+
+        if (enemyAI != null)
+        {
+            // Define o jogador como alvo.
+            if (playerTransform != null)
+                enemyAI.SetTarget(playerTransform);
+
+            // Ativa a entrada somente se estiver habilitada.
+            if (ativarEntrada && enemyEntryTarget != null)
+            {
+                enemyAI.SetEntryTarget(enemyEntryTarget);
+            }
+        }
+        else
+        {
+            Debug.LogError("O Prefab não possui EnemyAI!");
+        }
     }
 
     private void OnTriggerEnter2D(Collider2D other)
@@ -65,8 +118,9 @@ public class GateController : MonoBehaviour
         if (other.CompareTag("Player") && !aberto)
         {
             playerPerto = true;
+            playerTransform = other.transform.root;
 
-            prompt = other.transform.root
+            prompt = playerTransform
                 .GetComponentInChildren<InteractionPrompt>(true);
 
             if (prompt != null)

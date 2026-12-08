@@ -8,6 +8,25 @@ public class EnemyAI : MonoBehaviour
     [Header("Target")]
     [SerializeField] private Transform player;
 
+
+    [Header("Entry Settings")]
+    [SerializeField] private bool useEntry = false;
+    [SerializeField] private Transform entryTarget;
+
+    private enum EntryAxis
+   {
+    Horizontal,
+    Vertical
+    }
+
+    [SerializeField] private EntryAxis entryAxis = EntryAxis.Horizontal;
+    [SerializeField] private float entrySpeed = 3f;
+    [SerializeField] private float entryTolerance = 0.05f;
+
+private bool isEntering;
+private float originalGravityScale;
+
+
     [Header("Detection Settings")]
     [SerializeField] private float detectionRange = 5f;
 
@@ -63,6 +82,8 @@ public class EnemyAI : MonoBehaviour
     {
         if (rb == null)
             rb = GetComponent<Rigidbody2D>();
+        
+        originalGravityScale = rb.gravityScale;
 
         if (sprite == null)
             sprite = GetComponent<SpriteRenderer>();
@@ -74,42 +95,124 @@ public class EnemyAI : MonoBehaviour
             playerHealth = player.GetComponent<PlayerHealth>();
     }
 
-    private void Update()
+    private void Start()
     {
-        if (isDead || player == null)
-            return;
+    isEntering = useEntry && entryTarget != null;
 
-        float distance = Vector2.Distance(
-            transform.position,
-            player.position
-        );
+    if (isEntering)
+     {
+        isChasing = false;
+        rb.linearVelocity = Vector2.zero;
 
-        isChasing = distance <= detectionRange;
+        // Se a entrada for vertical, desativa a gravidade temporariamente.
+        if (entryAxis == EntryAxis.Vertical)
+            rb.gravityScale = 0f;
+     }
     }
+
+    private void Update()
+{
+    if (isDead || isEntering || player == null)
+        return;
+
+    float distance = Vector2.Distance(
+        transform.position,
+        player.position
+    );
+
+    isChasing = distance <= detectionRange;
+}
 
     private void FixedUpdate()
+{
+    if (isDead || isKnockedBack)
+        return;
+
+    // Primeiro verifica se o inimigo ainda está entrando.
+    if (isEntering)
     {
-        if (isDead || isKnockedBack)
-            return;
-
-        if (player == null || !isChasing)
-        {
-            StopMovement();
-            return;
-        }
-
-        float distanceX = player.position.x - transform.position.x;
-        float distanceY = Mathf.Abs(player.position.y - transform.position.y);
-
-        if (Mathf.Abs(distanceX) <= attackRange && distanceY <= 1.2f)
-        {
-            StopMovement();
-            AttackPlayer();
-            return;
-        }
-
-        ChasePlayer();
+        MoveToEntry();
+        return;
     }
+
+    if (player == null || !isChasing)
+    {
+        StopMovement();
+        return;
+    }
+
+    float distanceX = player.position.x - transform.position.x;
+    float distanceY = Mathf.Abs(player.position.y - transform.position.y);
+
+    if (Mathf.Abs(distanceX) <= attackRange && distanceY <= 1.2f)
+    {
+        StopMovement();
+        AttackPlayer();
+        return;
+    }
+
+    ChasePlayer();
+}
+
+
+private void MoveToEntry()
+{
+    Vector2 targetPosition = entryTarget.position;
+
+    // Limita o movimento ao eixo escolhido.
+    if (entryAxis == EntryAxis.Horizontal)
+    {
+        targetPosition.y = rb.position.y;
+    }
+    else
+    {
+        targetPosition.x = rb.position.x;
+    }
+
+    // Calcula a próxima posição.
+    Vector2 nextPosition = Vector2.MoveTowards(
+        rb.position,
+        targetPosition,
+        entrySpeed * Time.fixedDeltaTime
+    );
+
+    rb.MovePosition(nextPosition);
+
+    // Animação de caminhada.
+    if (anim != null)
+        anim.SetBool("isWalking", true);
+
+    // Vira o inimigo quando a entrada é horizontal.
+    if (entryAxis == EntryAxis.Horizontal && sprite != null)
+    {
+        float direction = targetPosition.x - rb.position.x;
+
+        if (Mathf.Abs(direction) > 0.01f)
+            sprite.flipX = direction < 0;
+    }
+
+    // Verifica se chegou ao destino.
+    
+if (Vector2.Distance(nextPosition, targetPosition) <= entryTolerance)
+{
+    isEntering = false;
+
+    rb.position = targetPosition;
+    rb.linearVelocity = Vector2.zero;
+
+    if (entryAxis == EntryAxis.Vertical)
+        rb.gravityScale = originalGravityScale;
+
+    if (anim != null)
+    {
+        anim.SetBool("isWalking", false);
+    }
+
+    Debug.Log("Entrada finalizada! EnemyAI ativada.");
+}
+
+}
+
 
     private void ChasePlayer()
     {
@@ -368,4 +471,14 @@ private IEnumerator DeathRoutine()
         if (player != null)
             playerHealth = player.GetComponent<PlayerHealth>();
     }
+
+public void SetEntryTarget(Transform target)
+{
+    if (target == null)
+        return;
+
+    entryTarget = target;
+    useEntry = true;
+}
+
 }
