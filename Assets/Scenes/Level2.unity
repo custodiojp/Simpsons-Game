@@ -326,7 +326,7 @@ Canvas:
   m_GameObject: {fileID: 50633669}
   m_Enabled: 1
   serializedVersion: 3
-  m_RenderMode: 0
+  m_RenderMode: 1
   m_Camera: {fileID: 0}
   m_PlaneDistance: 100
   m_PixelPerfect: 0
@@ -355,6 +355,7 @@ RectTransform:
   m_Children:
   - {fileID: 1171858293}
   - {fileID: 482626507}
+  - {fileID: 1170188676}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -392,7 +393,7 @@ Transform:
   m_GameObject: {fileID: 79284579}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -40.045746, y: -3.8446202, z: -10}
+  m_LocalPosition: {x: -40.589478, y: -3.8456101, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1577,7 +1578,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5dbde9733a2676c45a1920e0c6dc2724, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ChangeScene
-  nomeDaCena: Level2
+  nomeDaCena: Menu
 --- !u!61 &500726594
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -2981,7 +2982,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1170188676
 RectTransform:
   m_ObjectHideFlags: 0
@@ -2991,18 +2992,18 @@ RectTransform:
   m_GameObject: {fileID: 1170188675}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.28384, y: 0.28384, z: 0.28384}
+  m_LocalScale: {x: 0.69463736, y: 0.69463736, z: 0.69463736}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 179116242}
   - {fileID: 845569200}
   - {fileID: 641491898}
   - {fileID: 1413551745}
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 50633673}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 322.5, y: 129.5}
+  m_AnchoredPosition: {x: 0.000030518, y: 0}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1171858292
@@ -4645,7 +4646,6 @@ SceneRoots:
   - {fileID: 1822453070}
   - {fileID: 50633673}
   - {fileID: 1443166740}
-  - {fileID: 1170188676}
   - {fileID: 1816972417}
   - {fileID: 2341674}
   - {fileID: 1147593838}
