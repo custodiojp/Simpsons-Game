@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: 499032b3ae2a07d4d8ee81b04b16af3f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8408778683659473420
+    second: ReloadIcon_0
+  - first:
+      213: -1166228499726624990
+    second: ReloadIcon_1
+  - first:
+      213: 365761099501472455
+    second: ReloadIcon_2
+  - first:
+      213: -3546707857326991860
+    second: ReloadIcon_3
+  - first:
+      213: -1355704282160775670
+    second: ReloadIcon_4
+  - first:
+      213: 6202509501754991232
+    second: ReloadIcon_5
+  - first:
+      213: -63807513804228262
+    second: ReloadIcon_6
+  - first:
+      213: -4336040038969725941
+    second: ReloadIcon_7
+  - first:
+      213: 4588972290339076060
+    second: ReloadIcon_8
+  - first:
+      213: 1893901291624921516
+    second: ReloadIcon_9
+  - first:
+      213: -2085471078619794434
+    second: ReloadIcon_10
+  - first:
+      213: 1031124205249270886
+    second: ReloadIcon_11
+  - first:
+      213: 1147974255518149494
+    second: ReloadIcon_12
+  - first:
+      213: 3842404389819526896
+    second: ReloadIcon_13
+  - first:
+      213: -1307068434624616127
+    second: ReloadIcon_14
+  - first:
+      213: 3158929118639085563
+    second: ReloadIcon_15
+  - first:
+      213: -5037566736943753550
+    second: ReloadIcon_16
+  - first:
+      213: -2868511610816541696
+    second: ReloadIcon_17
+  - first:
+      213: -533761950812933491
+    second: ReloadIcon_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ReloadIcon_0
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 53
+        width: 383
+        height: 391
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fda99db6540e4b80800000000000000
+      internalID: -8408778683659473420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReloadIcon_1
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 454
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2279bd2cb59b0dfe0800000000000000
+      internalID: -1166228499726624990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReloadIcon_2
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 454
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ca017838c1731500800000000000000
+      internalID: 365761099501472455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReloadIcon_3
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 454
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0610f9beff87cec0800000000000000
+      internalID: -3546707857326991860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReloadIcon_4
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 454
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0eb45163229f2de0800000000000000
+      internalID: -1355704282160775670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReloadIcon_5
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 454
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0826710978db31650800000000000000
+      internalID: 6202509501754991232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReloadIcon_6
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 454
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a59b2bd776f4d1ff0800000000000000
+      internalID: -63807513804228262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReloadIcon_7
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 65
+        width: 362
+        height: 363
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0ca651de8a43d3c0800000000000000
+      internalID: -4336040038969725941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReloadIcon_8
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 454
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd775c11cfd4faf30800000000000000
+      internalID: 4588972290339076060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReloadIcon_9
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 454
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca9f4feb03d784a10800000000000000
+      internalID: 1893901291624921516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReloadIcon_10
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 454
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef334817a1bee03e0800000000000000
+      internalID: -2085471078619794434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReloadIcon_11
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 454
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6649035600a4f4e00800000000000000
+      internalID: 1031124205249270886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReloadIcon_12
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 454
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67be37fc08c6eef00800000000000000
+      internalID: 1147974255518149494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReloadIcon_13
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 454
+        width: 7
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fe28924f66f25530800000000000000
+      internalID: 3842404389819526896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReloadIcon_14
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 454
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 149e2111f2c5cdde0800000000000000
+      internalID: -1307068434624616127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReloadIcon_15
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 454
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf7de13fb45c6db20800000000000000
+      internalID: 3158929118639085563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReloadIcon_16
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 454
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b6d4203eb7f61ab0800000000000000
+      internalID: -5037566736943753550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReloadIcon_17
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 454
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00c423353eff038d0800000000000000
+      internalID: -2868511610816541696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReloadIcon_18
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 454
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d82fc2f6552b798f0800000000000000
+      internalID: -533761950812933491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 42bb0e5ee674f5b41bc41f874c7829d5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ReloadIcon_0: -8408778683659473420
+      ReloadIcon_1: -1166228499726624990
+      ReloadIcon_10: -2085471078619794434
+      ReloadIcon_11: 1031124205249270886
+      ReloadIcon_12: 1147974255518149494
+      ReloadIcon_13: 3842404389819526896
+      ReloadIcon_14: -1307068434624616127
+      ReloadIcon_15: 3158929118639085563
+      ReloadIcon_16: -5037566736943753550
+      ReloadIcon_17: -2868511610816541696
+      ReloadIcon_18: -533761950812933491
+      ReloadIcon_2: 365761099501472455
+      ReloadIcon_3: -3546707857326991860
+      ReloadIcon_4: -1355704282160775670
+      ReloadIcon_5: 6202509501754991232
+      ReloadIcon_6: -63807513804228262
+      ReloadIcon_7: -4336040038969725941
+      ReloadIcon_8: 4588972290339076060
+      ReloadIcon_9: 1893901291624921516
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

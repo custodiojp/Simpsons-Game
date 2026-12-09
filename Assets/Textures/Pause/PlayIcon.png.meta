@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: 258cbda09844d63418ff7cdcc8d11ad5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8770034739519435172
+    second: PlayIcon_0
+  - first:
+      213: 4824523591757157066
+    second: PlayIcon_1
+  - first:
+      213: -3151987291964396165
+    second: PlayIcon_2
+  - first:
+      213: -8684600319991350104
+    second: PlayIcon_3
+  - first:
+      213: -8837887698227052326
+    second: PlayIcon_4
+  - first:
+      213: -5342252835089758966
+    second: PlayIcon_5
+  - first:
+      213: -8050329811563088285
+    second: PlayIcon_6
+  - first:
+      213: 7470431514969599181
+    second: PlayIcon_7
+  - first:
+      213: -1220085130605531759
+    second: PlayIcon_8
+  - first:
+      213: -3874894519495387955
+    second: PlayIcon_9
+  - first:
+      213: -1464203753571768691
+    second: PlayIcon_10
+  - first:
+      213: -2000576251405125483
+    second: PlayIcon_11
+  - first:
+      213: 2813986345729874535
+    second: PlayIcon_12
+  - first:
+      213: -2333373801778506418
+    second: PlayIcon_13
+  - first:
+      213: -6722769349447367287
+    second: PlayIcon_14
+  - first:
+      213: 1037784899467823772
+    second: PlayIcon_15
+  - first:
+      213: -8839077853902235079
+    second: PlayIcon_16
+  - first:
+      213: -4844330133633403734
+    second: PlayIcon_17
+  - first:
+      213: -6157461166466726781
+    second: PlayIcon_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PlayIcon_0
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 57
+        width: 364
+        height: 379
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5ecb1bbed39a4680800000000000000
+      internalID: -8770034739519435172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayIcon_1
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 454
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac25d2135a624f240800000000000000
+      internalID: 4824523591757157066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayIcon_2
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 454
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7daae50244e144d0800000000000000
+      internalID: -3151987291964396165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayIcon_3
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 454
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8acfbae950a1a7780800000000000000
+      internalID: -8684600319991350104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayIcon_4
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 454
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0c16ea6f3895580800000000000000
+      internalID: -8837887698227052326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayIcon_5
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 454
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a05c628d9518cd5b0800000000000000
+      internalID: -5342252835089758966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayIcon_6
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 454
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3667b0950bb774090800000000000000
+      internalID: -8050329811563088285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayIcon_7
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 0
+        width: 433
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcc65a002ed4ca760800000000000000
+      internalID: 7470431514969599181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayIcon_8
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 454
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19d658ab903611fe0800000000000000
+      internalID: -1220085130605531759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayIcon_9
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 454
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc49e5fe6fb993ac0800000000000000
+      internalID: -3874894519495387955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayIcon_10
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 454
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d86af8d917a1eabe0800000000000000
+      internalID: -1464203753571768691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayIcon_11
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 454
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5983ae4bf768c34e0800000000000000
+      internalID: -2000576251405125483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayIcon_12
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 455
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76a570c1ca94d0720800000000000000
+      internalID: 2813986345729874535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayIcon_13
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 454
+        width: 7
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e451ac8d3e03e9fd0800000000000000
+      internalID: -2333373801778506418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayIcon_14
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 454
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9854e4b35ece3b2a0800000000000000
+      internalID: -6722769349447367287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayIcon_15
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 454
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a4b0e1ed3f66e00800000000000000
+      internalID: 1037784899467823772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayIcon_16
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 454
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93a9228f589455580800000000000000
+      internalID: -8839077853902235079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayIcon_17
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 454
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa47f0ae86b75ccb0800000000000000
+      internalID: -4844330133633403734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayIcon_18
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 454
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3840d7651bd4c8aa0800000000000000
+      internalID: -6157461166466726781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2fc2ec6848594d445ae00aee02f3e300
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PlayIcon_0: -8770034739519435172
+      PlayIcon_1: 4824523591757157066
+      PlayIcon_10: -1464203753571768691
+      PlayIcon_11: -2000576251405125483
+      PlayIcon_12: 2813986345729874535
+      PlayIcon_13: -2333373801778506418
+      PlayIcon_14: -6722769349447367287
+      PlayIcon_15: 1037784899467823772
+      PlayIcon_16: -8839077853902235079
+      PlayIcon_17: -4844330133633403734
+      PlayIcon_18: -6157461166466726781
+      PlayIcon_2: -3151987291964396165
+      PlayIcon_3: -8684600319991350104
+      PlayIcon_4: -8837887698227052326
+      PlayIcon_5: -5342252835089758966
+      PlayIcon_6: -8050329811563088285
+      PlayIcon_7: 7470431514969599181
+      PlayIcon_8: -1220085130605531759
+      PlayIcon_9: -3874894519495387955
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
